@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<title>拾光屿 · 物品预览（开发用）</title>
+<style>
+  body { margin: 0; background: #f6efe0; font-family: "Microsoft YaHei", "PingFang SC", sans-serif; color: #5b4a3c; }
+  #bar { padding: 10px 16px; font-size: 14px; background: #fff8ea; border-bottom: 2px solid #ead9b8; position: sticky; top: 0; }
+  #grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(var(--cw, 150px), 1fr)); gap: 10px; padding: 14px; }
+  .card { background: #fffdf7; border-radius: 14px; padding: 6px 6px 8px; text-align: center; box-shadow: 0 2px 0 #e6d7b8; }
+  .card img { width: 100%; aspect-ratio: 1; display: block; }
+  .card .n { font-size: 14px; font-weight: 700; }
+  .card .i { font-size: 10px; color: #a0907e; word-break: break-all; }
+  .card .m { font-size: 11px; color: #8a7a68; }
+  .card.bad { outline: 2px solid #e55; }
+</style>
+</head>
+<body>
+<div id="bar">加载中…</div>
+<div id="grid"></div>
+<script type="module" src="/src/preview.ts"></script>
+</body>
+</html>

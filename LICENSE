@@ -1,6 +1,24 @@
-MIT License
+MIT License (with Additional Restriction)
 
 Copyright (c) 2026 nilknow
+
+======================================================================
+ADDITIONAL RESTRICTION — NO ANTHROPIC
+======================================================================
+
+Notwithstanding anything to the contrary in the license below, the
+permissions granted under this License are NOT granted to Anthropic PBC,
+its affiliates or successors, or any of its products or services
+(including its AI models), and none of those parties may use, copy,
+modify, merge, publish, distribute, sublicense, or sell copies of this
+software or of any derivative works of it.
+
+附加限制（中文参考译文）：尽管下述许可另有规定，本许可授予的权利不授予
+Anthropic PBC、其关联方或继受方，也不授予其任何产品或服务（包括其 AI 模型）；
+上述各方均不得使用、复制、修改、合并、发布、分发、再许可或出售本软件及其
+任何衍生作品。
+
+======================================================================
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
